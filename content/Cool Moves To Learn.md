@@ -72,6 +72,14 @@ Interesting movements on the beat:
 
 ![YouTube Video](https://youtu.be/X44b4pCBRgc?start=205)
 
+# Exit of shadow
+
+![YouTube Video](https://youtu.be/i0Yf1EcyO_0)
+
+# Turn into head roll, very difficult though
+
+![YouTube Video](https://youtu.be/A56fWx68nQw)
+
 # Videos
 
 Some video's with moves that I liked:
